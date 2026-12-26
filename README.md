@@ -1,40 +1,53 @@
 # Hi, I'm Dionisis Prokos 👋
 
-System & Network Administrator from Greece.
+System & Network Administrator from Greece. I run MikroTik networks, VPNs and Linux servers, and I write the tools I wish I had: small Windows apps that solve one real problem and install in one click.
 
-🔧 Specializing in:
-- Mikrotik Networking
-- VPN & Cybersecurity
-- Linux Servers
-- Network Automation
-- Python Tools
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dionisis%20Prokos-0A66C2)](https://www.linkedin.com/in/dionisis-prokos-2a4716236/)
+![Location](https://img.shields.io/badge/Based%20in-Greece-0D5EAF)
 
-## Major Projects
+## 🆕 Latest work
 
-### CRM Systems (Private Projects)
+### 📺 [TVmedia](https://github.com/DProkos/TVmedia) · [⬇ Download](https://github.com/DProkos/TVmedia/releases/latest/download/TVmedia-Setup.exe)
+Send videos, files and whole browser tabs from your PC to the Android TVs at home.
+Comes with its own Android TV player (Kotlin / Media3) that works without ADB, a Chrome/Edge extension that finds the video on any page, and a live view of what every TV is playing.
+`Python` `Tkinter` `Kotlin` `Android TV` `Chrome extension` `ADB`
 
-- **Gym Cloud CRM**
-  Cloud-based CRM for gym management with member profiles, subscriptions, payments and reporting dashboard.
+### 📹 [HikVision RTSP Tool](https://github.com/DProkos/HikVision-rtsp-tool) · [⬇ Download](https://github.com/DProkos/HikVision-rtsp-tool/releases/latest/download/HikRTSPViewer.exe)
+Live view of Hikvision NVR cameras in a 1/4/9/16 grid, with diagnostics for streams, codecs and encryption.
+`Python` `PyQt5` `RTSP` `ISAPI`
 
-- **IT Support CRM**
-  Internal CRM for client management, support tickets, issue tracking and automation tools.
+## 🌐 Networking & infrastructure
 
-- **Public Service CRM**
-  Custom CRM platform designed for public sector workflow management, document tracking and internal processes.
+| Project | What it does | Stack |
+|---|---|---|
+| [**PXEServer**](https://github.com/DProkos/PXEServer) | Complete PXE server for deploying Windows over the network: DHCP/ProxyDHCP, TFTP, HTTP, web UI, BIOS & UEFI, automatic driver injection. | C# · .NET 8 |
+| [**VPN-Mikro**](https://github.com/DProkos/VPN-Mikro) | Desktop WireGuard client with MikroTik integration, or standalone client mode. | Python · PyQt6 |
+| [**Mikrotik-AS**](https://github.com/DProkos/Mikrotik-AS) | Interactive script for the first setup of a MikroTik router: bridge, DHCP, NAT, DDNS. | Python · RouterOS |
 
-### Tools & Utilities
+## 🧰 Desktop tools
 
-- **VPN-Mikro**
-  Desktop VPN client with MikroTik / WireGuard integration.
+| Project | What it does | Stack |
+|---|---|---|
+| [**BulkEmailSender**](https://github.com/DProkos/BulkEmailSender) | Personalised bulk email over SMTP, with throttling, a queue and crash recovery. | Python |
+| [**AudioConverter**](https://github.com/DProkos/AudioConverter) | Converts voice messages to the WAV format that 3CX and Yeastar phone systems expect. | Python |
+| [**OutlookCredentialCleaner**](https://github.com/DProkos/OutlookCredentialCleaner) | Fixes Outlook password prompts for Gmail, Yahoo and others by clearing stale credentials. | Python |
 
-- **Bulk Email Sender**
-  bulk personalized emails via SMTP.
+## 🏢 Web apps & CRM (private)
 
-- **OutlookCredentialCleaner**
-  Tool to fix Outlook credential issues.
+- **Gym Cloud CRM**: members, subscriptions, payments and reports for gyms.
+- **IT Support CRM**: clients, support tickets and issue tracking.
+- **Public Service CRM**: workflows and document tracking for the public sector.
 
-- **AudioConverter**
-  Convert audio messages for telephony systems.
+## 🛠 Tech stack
 
-## Tech Stack
-Python • Linux • Mikrotik • Networking • VPN • SQL
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Android](https://img.shields.io/badge/Android%20TV-3DDC84?logo=android&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?logo=mikrotik&logoColor=white)
+![WireGuard](https://img.shields.io/badge/WireGuard-88171A?logo=wireguard&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
