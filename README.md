@@ -9,8 +9,8 @@ System & Network Administrator from Greece. I run MikroTik networks, VPNs and Li
 
 ### 📺 [TVmedia](https://github.com/DProkos/TVmedia) · [⬇ Download](https://github.com/DProkos/TVmedia/releases/latest/download/TVmedia-Setup.exe)
 Send videos, files and whole browser tabs from your PC to the Android TVs at home.
-Comes with its own Android TV player (Kotlin / Media3) that works without ADB, a Chrome/Edge extension that finds the video on any page, and a live view of what every TV is playing.
-`Python` `Tkinter` `Kotlin` `Android TV` `Chrome extension` `ADB`
+Comes with its own Android TV player (Kotlin / Media3) that works without ADB, a Chrome/Edge extension that finds the video and its subtitles on any page, automatic subtitle sync with the movie's audio, and a live view of what every TV is playing.
+`Python` `Tkinter` `Kotlin` `Android TV` `Chrome extension` `Subtitles` `ADB`
 
 ### 📹 [HikVision RTSP Tool](https://github.com/DProkos/HikVision-rtsp-tool) · [⬇ Download](https://github.com/DProkos/HikVision-rtsp-tool/releases/latest/download/HikRTSPViewer.exe)
 Live view of Hikvision NVR cameras in a 1/4/9/16 grid, with diagnostics for streams, codecs and encryption.
