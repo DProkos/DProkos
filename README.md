@@ -9,13 +9,15 @@ System & Network Administrator from Greece. I run MikroTik networks, VPNs and Li
 
 ### 📺 [TVmedia](https://github.com/DProkos/TVmedia) · [⬇ Download](https://github.com/DProkos/TVmedia/releases/latest/download/TVmedia-Setup.exe)
 Send videos, files and whole browser tabs from your PC to the Android TVs at home.
-Comes with its own Android TV player (Kotlin / Media3) that works without ADB, a **video club** that turns your movie and series folders into a streaming-style library on the TV (posters and details from TMDB), your own **channel list** with categories that the TV keeps even with the PC off, a Chrome/Edge extension that finds the video and its subtitles on any page, automatic subtitle sync with the movie's audio, and a live view of what every TV is playing.
+Comes with its own Android TV player (Kotlin / Media3) that works without ADB and also runs on phones and tablets, a **video club** that turns your movie and series folders into a streaming-style library on the TV (posters and details from TMDB), your own **channel list** with categories that the TV keeps even with the PC off, a Chrome/Edge extension that finds the video and its subtitles on any page, automatic subtitle sync with the movie's audio, and a live view of what every TV is playing.
 `Python` `Tkinter` `Kotlin` `Android TV` `Media3` `Chrome extension` `TMDB` `M3U` `Subtitles` `ADB`
 
 **Releases**
 
 | Version | What's new |
 |---|---|
+| [**1.8.0**](https://github.com/DProkos/TVmedia/releases/tag/v1.8.0) · Phones & tablets | The same player on phones and tablets with touch screens, downloads for offline viewing, automatic PC discovery, and Send to TV (TVmedia Player, Chromecast, DLNA) |
+| [**1.7.0**](https://github.com/DProkos/TVmedia/releases/tag/v1.7.0) · Web movies | Add movies found online to the video club from the extension; replacing a link keeps your place |
 | [**1.6.0**](https://github.com/DProkos/TVmedia/releases/tag/v1.6.0) · Video club | Movie & series library on the TV with posters from TMDB, a Subtitles button that re-syncs subtitles with the audio, smarter channel import and link check |
 | [**1.5.0**](https://github.com/DProkos/TVmedia/releases/tag/v1.5.0) · Channels | Channel list built on the PC with categories, favorites and logos; zapping on the TV, works with the PC off |
 | [**1.4.1**](https://github.com/DProkos/TVmedia/releases/tag/v1.4.1) · Subtitle sync | Automatic subtitle sync with the movie's audio, manual sync on the TV |
