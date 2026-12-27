@@ -16,6 +16,7 @@ Comes with its own Android TV player (Kotlin / Media3) that works without ADB an
 
 | Version | What's new |
 |---|---|
+| [**1.8.3**](https://github.com/DProkos/TVmedia/releases/tag/v1.8.3) · Search | Search the video club by title (Greek, no accents or Greeklish); steadier remote navigation |
 | [**1.8.2**](https://github.com/DProkos/TVmedia/releases/tag/v1.8.2) · In the car | Android Auto: channels, movies, series and downloads as audio, with the steering-wheel buttons |
 | [**1.8.1**](https://github.com/DProkos/TVmedia/releases/tag/v1.8.1) · Auto updates | The player updates itself on TVs and phones from your PC; video club export/import; single channels from a link; sharper, tidier Windows app |
 | [**1.8.0**](https://github.com/DProkos/TVmedia/releases/tag/v1.8.0) · Phones & tablets | The same player on phones and tablets with touch screens, downloads for offline viewing, automatic PC discovery, and Send to TV (TVmedia Player, Chromecast, DLNA) |
