@@ -16,6 +16,7 @@ Comes with its own Android TV player (Kotlin / Media3) that works without ADB an
 
 | Version | What's new |
 |---|---|
+| [**1.8.6**](https://github.com/DProkos/TVmedia/releases/tag/v1.8.6) · Remote-friendly search | New search screen for the TV remote, icons for every category, slimmer top bar |
 | [**1.8.5**](https://github.com/DProkos/TVmedia/releases/tag/v1.8.5) · Search by category | Video club search by genre on the TV; rename or delete devices with right-click |
 | [**1.8.4**](https://github.com/DProkos/TVmedia/releases/tag/v1.8.4) · Update fix | Tapping Update in the player on phones and tablets works again |
 | [**1.8.3**](https://github.com/DProkos/TVmedia/releases/tag/v1.8.3) · Search | Search the video club by title (Greek, no accents or Greeklish); steadier remote navigation |
